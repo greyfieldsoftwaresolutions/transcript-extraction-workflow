@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Automation working folders (keep the dirs, ignore their contents)
+inbox/*
+outbox/*
+!inbox/.gitkeep
+!outbox/.gitkeep
