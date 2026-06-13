@@ -1,0 +1,59 @@
+{
+  "tasks": [
+    {
+      "description": "Review Maria's revised onboarding mockups and send comments back",
+      "owner": "me",
+      "due": "before end of week"
+    },
+    {
+      "description": "Produce a first cut of the Q3 budget draft for finance",
+      "owner": "me",
+      "due": "next Monday"
+    },
+    {
+      "description": "Book flight for the Austin offsite",
+      "owner": "me",
+      "due": null
+    },
+    {
+      "description": "Confirm the Friday board prep call is on the calendar",
+      "owner": "me",
+      "due": null
+    }
+  ],
+  "appointments": [
+    {
+      "description": "Company offsite in Austin",
+      "when": "March 14-15",
+      "participants": null
+    },
+    {
+      "description": "Board prep call",
+      "when": "Friday at 10am",
+      "participants": "Eleanor and the CFO"
+    }
+  ],
+  "follow_ups": [
+    {
+      "description": "Discuss the API migration concerns",
+      "with_whom": "Tom"
+    },
+    {
+      "description": "Circle back on first-week goals",
+      "with_whom": "new hire in marketing"
+    }
+  ],
+  "waiting_on": [
+    {
+      "description": "Signed contract (sent by legal ~2 weeks ago); should chase it",
+      "from_whom": "Northwind"
+    },
+    {
+      "description": "Updated headcount numbers, needed to finalize the budget",
+      "from_whom": "HR"
+    }
+  ],
+  "unclear": [
+    "Vendor pricing situation - speaker isn't sure what was decided in the meeting and needs to revisit it."
+  ]
+}
